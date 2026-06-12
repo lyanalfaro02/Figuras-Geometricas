@@ -1,0 +1,180 @@
+body{
+    margin:0;
+    font-family:Comic Sans MS, sans-serif;
+    text-align:center;
+    background:linear-gradient(to bottom,#87CEEB,#FFFFFF);
+    min-height:100vh;
+}
+
+h1{
+    color:#ff5722;
+    margin-top:20px;
+}
+
+p{
+    font-size:20px;
+}
+
+.botones{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin:20px;
+}
+
+.botones button{
+    font-size:22px;
+    padding:15px 25px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    background:#FFD54F;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.botones button:hover{
+    transform:scale(1.1);
+}
+
+.contenedor{
+    width:90%;
+    max-width:700px;
+    margin:auto;
+}
+
+.figura{
+    display:none;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    margin-top:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+input{
+    display:block;
+    width:80%;
+    margin:10px auto;
+    padding:12px;
+    font-size:18px;
+    border-radius:10px;
+    border:2px solid #ddd;
+}
+
+.figura button{
+    background:#4CAF50;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.figura button:hover{
+    transform:scale(1.05);
+}
+
+.formula{
+    background:#FFF3CD;
+    border-radius:15px;
+    padding:10px;
+    margin:15px 0;
+}
+
+.formula p{
+    margin:5px 0;
+    font-size:18px;
+}
+
+#dibujo{
+    font-size:90px;
+    margin-top:20px;
+}
+
+#resultado{
+    background:white;
+    margin-top:20px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+    animation:aparecer .5s;
+}
+
+#area,
+#perimetro{
+    font-size:24px;
+    color:#2196F3;
+    font-weight:bold;
+}
+
+#procedimientoBox{
+    background:#E8F5E9;
+    width:80%;
+    max-width:500px;
+    margin:20px auto;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+#procedimiento{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.limpiar{
+    background:#ff5252;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+    margin-top:15px;
+    transition:0.3s;
+}
+
+.limpiar:hover{
+    transform:scale(1.05);
+}
+
+#mensaje{
+    font-size:24px;
+    font-weight:bold;
+    color:#ff9800;
+    margin-top:20px;
+}
+
+@keyframes aparecer{
+    from{
+        transform:scale(0.9);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+@media(max-width:600px){
+
+    .botones button{
+        width:90%;
+    }
+
+    input{
+        width:90%;
+    }
+
+    #procedimientoBox{
+        width:95%;
+    }
+
+    #dibujo{
+        font-size:70px;
+    }
+}

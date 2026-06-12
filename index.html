@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figuras Divertidas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>🎨 Aprendamos Figuras Geométricas 🎨</h1>
+    <p>Selecciona una figura y calcula su área y perímetro</p>
+
+    <div class="botones">
+        <button onclick="mostrarFigura('cuadrado')">🟦 Cuadrado</button>
+        <button onclick="mostrarFigura('rectangulo')">🟩 Rectángulo</button>
+        <button onclick="mostrarFigura('circulo')">🔵 Círculo</button>
+        <button onclick="mostrarFigura('triangulo')">🔺 Triángulo</button>
+    </div>
+
+    <div class="contenedor">
+
+        <!-- CUADRADO -->
+        <div id="cuadrado" class="figura">
+            <h2>🟦 Cuadrado</h2>
+
+            <div class="formula">
+                <p><strong>Área:</strong> lado × lado</p>
+                <p><strong>Perímetro:</strong> 4 × lado</p>
+            </div>
+
+            <input type="number" id="lado" placeholder="Lado">
+            <button onclick="calcularCuadrado()">Calcular</button>
+        </div>
+
+        <!-- RECTÁNGULO -->
+        <div id="rectangulo" class="figura">
+            <h2>🟩 Rectángulo</h2>
+
+            <div class="formula">
+                <p><strong>Área:</strong> base × altura</p>
+                <p><strong>Perímetro:</strong> 2 × (base + altura)</p>
+            </div>
+
+            <input type="number" id="baseR" placeholder="Base">
+            <input type="number" id="alturaR" placeholder="Altura">
+            <button onclick="calcularRectangulo()">Calcular</button>
+        </div>
+
+        <!-- CÍRCULO -->
+        <div id="circulo" class="figura">
+            <h2>🔵 Círculo</h2>
+
+            <div class="formula">
+                <p><strong>Área:</strong> π × radio²</p>
+                <p><strong>Perímetro:</strong> 2 × π × radio</p>
+            </div>
+
+            <input type="number" id="radio" placeholder="Radio">
+            <button onclick="calcularCirculo()">Calcular</button>
+        </div>
+
+        <!-- TRIÁNGULO -->
+        <div id="triangulo" class="figura">
+            <h2>🔺 Triángulo</h2>
+
+            <div class="formula">
+                <p><strong>Área:</strong> (base × altura) ÷ 2</p>
+                <p><strong>Perímetro:</strong> lado1 + lado2 + lado3</p>
+            </div>
+
+            <input type="number" id="baseT" placeholder="Base">
+            <input type="number" id="alturaT" placeholder="Altura">
+            <input type="number" id="lado1" placeholder="Lado 1">
+            <input type="number" id="lado2" placeholder="Lado 2">
+            <input type="number" id="lado3" placeholder="Lado 3">
+
+            <button onclick="calcularTriangulo()">Calcular</button>
+        </div>
+
+        <!-- RESULTADOS -->
+        <div id="resultado">
+            <h2>⭐ Resultado ⭐</h2>
+
+            <p id="area">Área:</p>
+            <p id="perimetro">Perímetro:</p>
+
+            <div id="procedimientoBox">
+                <h3>📝 Procedimiento</h3>
+                <p id="procedimiento">
+                    Aquí aparecerán los pasos.
+                </p>
+            </div>
+
+            <button class="limpiar" onclick="limpiarTodo()">
+                🧹 Limpiar
+            </button>
+        </div>
+
+        <!-- MENSAJES -->
+        <p id="mensaje"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
